@@ -489,7 +489,7 @@
             </div>
         </section>
 
-        <!-- 06. QR CODE (MENGGUNAKAN BARCODE BARU ANDA) & KONTAK -->
+        <!-- 06. QR CODE MENGGUNAKAN FILE qrcode.png & KONTAK -->
         <section id="kontak" class="cad-panel p-8 lg:p-10 rounded-xl space-y-6 text-center border border-[#30363d]">
             <div>
                 <span class="text-xs text-orange-400 mono block mb-1">06 // AKSES PORTOFOLIO & NARAHUBUNG</span>
@@ -498,17 +498,9 @@
             </div>
             
             <div class="flex justify-center">
-                <!-- Barcode Baru Anda -->
-                <div class="relative inline-block bg-white p-4 rounded-xl shadow-2xl border-2 border-orange-500/30">
-                    <img id="qrcode" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://portofolio-ahmad-maulidi-3dmodeler.netlify.app/&ecc=H" alt="QR Code Portofolio" class="w-36 h-36 mx-auto block">
-                    <!-- Logo Segitiga Khas Teknik Sipil di Tengah Barcode -->
-                    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                        <div class="w-10 h-10 bg-white rounded-lg shadow-md border border-orange-500 flex items-center justify-center p-1.5">
-                            <svg viewBox="0 0 24 24" class="w-full h-full fill-orange-600" xmlns="http://www.w3.org/2000/svg">
-                                <polygon points="12,2 22,22 2,22"/>
-                            </svg>
-                        </div>
-                    </div>
+                <!-- Memanggil file qrcode.png lokal Anda -->
+                <div class="bg-white p-4 rounded-xl shadow-2xl border-2 border-orange-500/30 inline-block">
+                    <img id="qrcode" src="qrcode.png" alt="QR Code Portofolio" class="w-36 h-36 mx-auto block">
                 </div>
             </div>
 
